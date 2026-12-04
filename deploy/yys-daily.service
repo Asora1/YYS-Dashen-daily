@@ -1,0 +1,16 @@
+[Unit]
+Description=NetEase Dashen Onmyoji sign-in and daily weekly monthly gifts
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=yysbot
+Group=yysbot
+WorkingDirectory=/opt/yys-daily
+ExecStart=/usr/bin/python3 /opt/yys-daily/yys_daily.py --config /opt/yys-daily/config.json --claim
+Environment=PYTHONUTF8=1
+UMask=0077
+TimeoutStartSec=600
+NoNewPrivileges=true
+PrivateTmp=true

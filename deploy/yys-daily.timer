@@ -1,0 +1,10 @@
+[Unit]
+Description=Run Onmyoji daily gift at 00:10 Beijing time
+
+[Timer]
+OnCalendar=*-*-* 00:10:00 Asia/Shanghai
+Persistent=true
+Unit=yys-daily.service
+
+[Install]
+WantedBy=timers.target

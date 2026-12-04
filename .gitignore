@@ -1,0 +1,18 @@
+config.json
+*.lock
+*.last-run.json
+*.session.cookies
+.yys-session-*
+*.har
+__pycache__/
+
+# Local reports, captures, backups and development output
+config.*.json
+!config.example.json
+*.bak
+*.tmp
+*.py[cod]
+.venv/
+logs/
+VALIDATION*.txt
+*.har.json
